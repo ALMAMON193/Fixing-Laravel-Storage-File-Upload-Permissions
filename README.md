@@ -1,7 +1,7 @@
 ## Issue: Laravel file errors (No such file or directory) occur because the paths used for chown and chmod are incorrect. The project is located at:
 
 ``` 
-/home/trucklinkgy-admin/htdocs/admin.trucklinkgy.com
+/home/your-directory/htdocs/your domain
 
 ```
 
